@@ -550,7 +550,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "/home/baibai/Documents/Projects/Electronic Trombone/Build/Aug 20 2026/Amplifier.csv",
+    "bom_export_filename": "../../Build/Aug 20 2026/Amplifier.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -575,7 +575,7 @@
           "group_by": false,
           "label": "Qty",
           "name": "${QUANTITY}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
@@ -623,7 +623,7 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -641,7 +641,7 @@
           "group_by": false,
           "label": "Description",
           "name": "Description",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
