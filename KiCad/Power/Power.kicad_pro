@@ -545,7 +545,7 @@
     "page_layout_descr_file": ""
   },
   "schematic": {
-    "annotate_start_num": 24,
+    "annotate_start_num": 26,
     "annotation": {
       "method": 0,
       "sort_order": 1
@@ -698,6 +698,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -710,7 +718,7 @@
         "uuid": "81f5f068-5e1a-45ef-aea1-95bb29db9f23"
       }
     ],
-    "used_designators": "#PWR1-64,H17-20,B1-2,C1-4,C27-30,D1-4,D24-27,J1-4,J9-16,R1-10,R43-51,TP1-18,TP25-29,RV1-9,RV25-33,SW1,U1-4",
+    "used_designators": "#PWR1-64,H17-20,B1-2,C1-4,C25-34,D1-4,D24-27,J1-4,J9-16,R1-10,R43-51,TP1-18,TP25-29,RV1-9,RV25-33,SW1,U1-4",
     "variants": []
   },
   "sheets": [

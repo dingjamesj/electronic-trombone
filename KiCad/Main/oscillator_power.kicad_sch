@@ -3411,7 +3411,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4dc7b290-39f4-4dd9-8df6-21690175ea98")
-		(property "Reference" "U?"
+		(property "Reference" "U1"
 			(at 46.99 20.32 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3531,7 +3531,7 @@
 		(instances
 			(project "Main"
 				(path "/941ae2de-688c-4a4a-93ca-25e8daf77ff7"
-					(reference "U?")
+					(reference "U1")
 					(unit 7)
 				)
 			)
