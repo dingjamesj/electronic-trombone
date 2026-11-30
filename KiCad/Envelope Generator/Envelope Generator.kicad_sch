@@ -2324,6 +2324,16 @@
 		)
 		(uuid "395fb14f-56fe-4925-81a2-bd4228dc19a6")
 	)
+	(text "Pot is simulated at half way"
+		(exclude_from_sim no)
+		(at 131.318 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "39dd10fa-4658-45f7-aa65-2586d2288d6c")
+	)
 	(text "Controls attack length.\n\nHas an HPF to turn the incoming pulse signal\ninto a controlled positive burst of voltage. The diode blocks\nthe negative burst of voltage from the pulse's falling edge.\n\nThe burst creates the attack by making the comparator output\nhigh (+9V) when it's above the reference voltage.\n\nThe length of the attack is controlled by the trim pots.\nThe left two control the burst's slope, while the right one\ncontrols the comparator's ref. voltage."
 		(exclude_from_sim no)
 		(at 59.69 27.178 0)
@@ -2395,6 +2405,16 @@
 			)
 		)
 		(uuid "9b890312-c41f-48f8-9a27-db5e0257c1ce")
+	)
+	(text "Pot is simulated at half way"
+		(exclude_from_sim no)
+		(at 130.048 82.296 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a4046a4c-c131-4b4c-a0b9-cfab207f9bd0")
 	)
 	(text "Turns the input into a binary signal, low is 0V and high is 9V.\n\nThis is needed because the input is not a binary signal, instead it is \neither -5V or a range between ~0V to ~2.5V since the input\nalso serves as the oscillator's control voltage."
 		(exclude_from_sim no)
