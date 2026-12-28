@@ -1695,7 +1695,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "034e3a68-cb29-477b-815a-d21eea839883")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR033"
 			(at 50.8 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -1754,7 +1754,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR033")
 					(unit 1)
 				)
@@ -1799,7 +1799,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 43.18 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -1898,7 +1898,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "U3")
 					(unit 5)
 				)
@@ -1923,7 +1923,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1377fbd8-146d-4da6-b37d-77a73da99bfc")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR029"
 			(at 30.48 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1982,7 +1982,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR029")
 					(unit 1)
 				)
@@ -2007,7 +2007,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "13bc4c12-cdc7-4747-b02e-93f6ca7170f7")
-		(property "Reference" "R1"
+		(property "Reference" "R23"
 			(at 38.1 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2079,7 +2079,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "R23")
 					(unit 1)
 				)
@@ -2104,7 +2104,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "14efa163-ce4b-47d9-8118-9fc99966306f")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR035"
 			(at 60.96 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -2164,7 +2164,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR035")
 					(unit 1)
 				)
@@ -2209,7 +2209,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 43.18 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2308,7 +2308,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "U2")
 					(unit 5)
 				)
@@ -2353,7 +2353,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 43.18 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -2452,7 +2452,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "U1")
 					(unit 5)
 				)
@@ -2477,7 +2477,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c95ed6b-e6f6-48b1-9bb1-25e68e47bca9")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR030"
 			(at 43.18 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -2537,7 +2537,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR030")
 					(unit 1)
 				)
@@ -2562,7 +2562,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ccedae1-edef-4008-bb9f-506f0e440416")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR031"
 			(at 43.18 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -2622,7 +2622,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR031")
 					(unit 1)
 				)
@@ -2647,7 +2647,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "475b017a-c80e-4efb-8108-8b5b20ae3a2d")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR023"
 			(at 20.32 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2707,7 +2707,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR023")
 					(unit 1)
 				)
@@ -2732,7 +2732,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4857ad43-dbd1-4e1f-bf46-8ba5df761cc3")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR038"
 			(at 81.28 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -2792,7 +2792,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR038")
 					(unit 1)
 				)
@@ -2808,7 +2808,7 @@
 	(symbol
 		(lib_id "Amplifier_Operational:TL074")
 		(at 91.44 30.48 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2837,7 +2837,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 90.17 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -2936,7 +2936,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "U3")
 					(unit 2)
 				)
@@ -2961,7 +2961,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5cfaacb4-2cde-48b4-9b93-da7a70f50772")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR027"
 			(at 30.48 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -3020,7 +3020,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR027")
 					(unit 1)
 				)
@@ -3045,7 +3045,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "619abb68-8785-4581-afcc-246a6c4ab9c4")
-		(property "Reference" "D1"
+		(property "Reference" "D10"
 			(at 28.2575 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3065,7 +3065,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 26.67 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3128,7 +3128,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "D10")
 					(unit 1)
 				)
@@ -3153,7 +3153,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6e34c090-ce86-48b7-bd68-5791dfd73b73")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR024"
 			(at 20.32 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3213,7 +3213,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR024")
 					(unit 1)
 				)
@@ -3238,7 +3238,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7b442f2c-d7aa-4059-ba1d-94d13df75401")
-		(property "Reference" "C3"
+		(property "Reference" "C8"
 			(at 25.3936 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3310,7 +3310,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "C8")
 					(unit 1)
 				)
@@ -3335,7 +3335,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80013302-2d46-458b-b124-099c0fe715ef")
-		(property "Reference" "C6"
+		(property "Reference" "C11"
 			(at 55.8736 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3407,7 +3407,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "C11")
 					(unit 1)
 				)
@@ -3432,7 +3432,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8204941e-88dd-4982-ac8e-9195349af55e")
-		(property "Reference" "C5"
+		(property "Reference" "C10"
 			(at 55.8736 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3504,7 +3504,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "C10")
 					(unit 1)
 				)
@@ -3529,7 +3529,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "825b3cd5-5f95-4864-927e-39ba7653ae40")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR025"
 			(at 21.59 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -3588,7 +3588,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR025")
 					(unit 1)
 				)
@@ -3613,7 +3613,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e01139a-6453-48a0-8dd7-ce9ae479be63")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR022"
 			(at 20.32 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3673,7 +3673,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR022")
 					(unit 1)
 				)
@@ -3698,7 +3698,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a5d1bba3-de0a-4944-b778-52311df1afd9")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR032"
 			(at 50.8 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -3757,7 +3757,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR032")
 					(unit 1)
 				)
@@ -3782,7 +3782,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aafce223-6c43-424f-a942-b9a64c531af5")
-		(property "Reference" "C4"
+		(property "Reference" "C9"
 			(at 55.8736 24.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3854,7 +3854,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "C9")
 					(unit 1)
 				)
@@ -3879,7 +3879,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "abe835a7-e6a2-4be6-92da-bc70224f8f71")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR036"
 			(at 60.96 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3939,7 +3939,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR036")
 					(unit 1)
 				)
@@ -3964,7 +3964,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad2323ec-962a-4ad6-80f9-f6cf22ef9209")
-		(property "Reference" "R2"
+		(property "Reference" "R24"
 			(at 38.1 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4036,7 +4036,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "R24")
 					(unit 1)
 				)
@@ -4061,7 +4061,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b7772512-3a02-4ec3-82ef-8b4dd32e2b19")
-		(property "Reference" "D2"
+		(property "Reference" "D11"
 			(at 28.2575 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4081,7 +4081,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 26.67 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4144,7 +4144,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "D11")
 					(unit 1)
 				)
@@ -4169,7 +4169,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bad765b4-2b35-47be-998f-8b5eb875aa5d")
-		(property "Reference" "C1"
+		(property "Reference" "C6"
 			(at 25.3936 24.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4241,7 +4241,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "C6")
 					(unit 1)
 				)
@@ -4266,7 +4266,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d7f33555-e0e5-4f76-a206-4de54b5c5350")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR037"
 			(at 60.96 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4326,7 +4326,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR037")
 					(unit 1)
 				)
@@ -4351,7 +4351,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed2db025-fe9d-406c-a4b1-9f4ad7d6e7b4")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR028"
 			(at 30.48 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -4410,7 +4410,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR028")
 					(unit 1)
 				)
@@ -4435,7 +4435,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4a83813-508b-49d8-ad5d-9d1e6f3f92f2")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR026"
 			(at 21.59 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -4494,7 +4494,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR026")
 					(unit 1)
 				)
@@ -4519,7 +4519,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f6c02203-6c9f-43eb-833c-40ba03ecd92b")
-		(property "Reference" "C2"
+		(property "Reference" "C7"
 			(at 25.3936 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4591,7 +4591,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "C7")
 					(unit 1)
 				)
@@ -4616,7 +4616,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe3c7329-da54-4977-9d61-f5569e600a56")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR034"
 			(at 50.8 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4675,7 +4675,7 @@
 		)
 		(instances
 			(project "Envelope Generator"
-				(path "/3fd2dffe-1f54-47ff-9fe6-6fb87d577d3b"
+				(path "/6ee2d4c9-1165-4e08-8c16-db53e03969c8"
 					(reference "#PWR034")
 					(unit 1)
 				)
@@ -4693,5 +4693,4 @@
 			(page "2")
 		)
 	)
-	(embedded_fonts no)
 )
