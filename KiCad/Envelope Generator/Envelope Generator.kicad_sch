@@ -2558,12 +2558,6 @@
 		(uuid "6b18786b-a1e1-4ec0-b2ad-f7c8b4497aad")
 	)
 	(junction
-		(at 226.06 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6c30db96-f363-4a03-854e-95d187076115")
-	)
-	(junction
 		(at 74.93 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2622,12 +2616,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a84e277d-0750-4cb4-b2c6-0bc778aa065d")
-	)
-	(junction
-		(at 226.06 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a98d79f0-6e06-42ec-8f55-df210b17465f")
 	)
 	(junction
 		(at 121.92 82.55)
@@ -2737,7 +2725,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 119.38) (xy 226.06 119.38)
+			(xy 215.9 119.38) (xy 231.14 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2874,16 +2862,6 @@
 			(type default)
 		)
 		(uuid "30b7160d-a398-4f0f-a645-fe5d775661e3")
-	)
-	(wire
-		(pts
-			(xy 226.06 63.5) (xy 226.06 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31848d6e-979f-4ce1-b996-f052bb4a4171")
 	)
 	(wire
 		(pts
@@ -3367,16 +3345,6 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 119.38) (xy 226.06 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88641ba8-6537-43ed-96e1-e9ae9dab0123")
-	)
-	(wire
-		(pts
 			(xy 34.29 165.1) (xy 35.56 165.1)
 		)
 		(stroke
@@ -3394,16 +3362,6 @@
 			(type default)
 		)
 		(uuid "8a316616-2765-47bb-a9d2-4f016ca163b7")
-	)
-	(wire
-		(pts
-			(xy 226.06 63.5) (xy 228.6 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a970d06-37ab-44d0-9e32-791dd0d2f375")
 	)
 	(wire
 		(pts
@@ -3437,7 +3395,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 63.5) (xy 226.06 63.5)
+			(xy 215.9 63.5) (xy 228.6 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3727,16 +3685,6 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 119.38) (xy 231.14 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e24406ad-e7d0-4256-a9af-5c8882a5572d")
-	)
-	(wire
-		(pts
 			(xy 38.1 111.76) (xy 40.64 111.76)
 		)
 		(stroke
@@ -3896,12 +3844,12 @@
 		(uuid "35a253ee-d47c-4090-aca7-57dfa26a2753")
 	)
 	(label "Unscaled Amp Out"
-		(at 226.06 77.47 0)
+		(at 223.52 63.5 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "4850089d-f16d-4a47-9a23-815e2fed1e13")
 	)
@@ -4066,12 +4014,12 @@
 		(uuid "e8472374-60fb-4ad2-8a15-9b7504efbde3")
 	)
 	(label "Unscaled Filter Out"
-		(at 226.06 133.35 0)
+		(at 223.52 119.38 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "fab9b020-f372-483b-b4b2-0047a17d5b98")
 	)
@@ -7184,7 +7132,7 @@
 	(symbol
 		(lib_id "Amplifier_Operational:TL074")
 		(at 208.28 63.5 0)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7314,7 +7262,7 @@
 			(project "Envelope Generator"
 				(path "/f00ec82e-7fb8-4c7e-bfac-cc036a335e43"
 					(reference "U2")
-					(unit 1)
+					(unit 3)
 				)
 			)
 		)
@@ -10957,7 +10905,7 @@
 		(lib_id "Amplifier_Operational:TL074")
 		(at 246.38 66.04 0)
 		(mirror x)
-		(unit 2)
+		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11086,7 +11034,7 @@
 			(project "Envelope Generator"
 				(path "/f00ec82e-7fb8-4c7e-bfac-cc036a335e43"
 					(reference "U2")
-					(unit 2)
+					(unit 4)
 				)
 			)
 		)
@@ -11435,7 +11383,7 @@
 	(symbol
 		(lib_id "Amplifier_Operational:TL074")
 		(at 265.43 68.58 0)
-		(unit 3)
+		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11565,7 +11513,7 @@
 			(project "Envelope Generator"
 				(path "/f00ec82e-7fb8-4c7e-bfac-cc036a335e43"
 					(reference "U2")
-					(unit 3)
+					(unit 1)
 				)
 			)
 		)
@@ -11790,7 +11738,7 @@
 	(symbol
 		(lib_id "Amplifier_Operational:TL074")
 		(at 129.54 60.96 0)
-		(unit 4)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11920,7 +11868,7 @@
 			(project "Envelope Generator"
 				(path "/f00ec82e-7fb8-4c7e-bfac-cc036a335e43"
 					(reference "U2")
-					(unit 4)
+					(unit 2)
 				)
 			)
 		)
