@@ -4531,6 +4531,16 @@
 	)
 	(wire
 		(pts
+			(xy 22.86 49.53) (xy 22.86 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f1adff5-df40-407a-b904-d691ee4632b7")
+	)
+	(wire
+		(pts
 			(xy 124.46 53.34) (xy 128.27 53.34)
 		)
 		(stroke
@@ -4551,7 +4561,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 31.75) (xy 22.86 35.56)
+			(xy 22.86 33.02) (xy 22.86 35.56)
 		)
 		(stroke
 			(width 0)
@@ -5191,6 +5201,16 @@
 	)
 	(wire
 		(pts
+			(xy 22.86 21.59) (xy 22.86 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba0baad7-e2ac-4129-ba87-fa017d20a8c9")
+	)
+	(wire
+		(pts
 			(xy 69.85 58.42) (xy 69.85 57.15)
 		)
 		(stroke
@@ -5221,7 +5241,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 35.56) (xy 22.86 39.37)
+			(xy 22.86 35.56) (xy 22.86 38.1)
 		)
 		(stroke
 			(width 0)
@@ -7839,7 +7859,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 250.19 133.35 0)
+		(at 228.6 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7850,7 +7870,7 @@
 		(fields_autoplaced yes)
 		(uuid "3ccedae1-edef-4008-bb9f-506f0e440416")
 		(property "Reference" "#PWR049"
-			(at 250.19 139.7 0)
+			(at 228.6 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7861,7 +7881,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 250.19 138.43 0)
+			(at 228.6 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7872,7 +7892,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 250.19 133.35 0)
+			(at 228.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7883,7 +7903,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 133.35 0)
+			(at 228.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7894,7 +7914,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 250.19 133.35 0)
+			(at 228.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9754,7 +9774,7 @@
 	)
 	(symbol
 		(lib_id "power:-5V")
-		(at 228.6 118.11 180)
+		(at 250.19 118.11 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9765,7 +9785,7 @@
 		(fields_autoplaced yes)
 		(uuid "66c96983-dfbf-44c1-8ff2-bc06f0807dcf")
 		(property "Reference" "#PWR043"
-			(at 228.6 114.3 0)
+			(at 250.19 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9776,7 +9796,7 @@
 			)
 		)
 		(property "Value" "-5V"
-			(at 228.6 123.19 0)
+			(at 250.19 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9786,7 +9806,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 228.6 118.11 0)
+			(at 250.19 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9797,7 +9817,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228.6 118.11 0)
+			(at 250.19 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9808,7 +9828,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-5V\""
-			(at 228.6 118.11 0)
+			(at 250.19 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10094,7 +10114,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 250.19 118.11 0)
+		(at 228.6 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10105,7 +10125,7 @@
 		(fields_autoplaced yes)
 		(uuid "72e66a4e-25f1-4ff3-99f0-3a13c128daf9")
 		(property "Reference" "#PWR048"
-			(at 250.19 124.46 0)
+			(at 228.6 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10116,7 +10136,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 250.19 123.19 0)
+			(at 228.6 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10127,7 +10147,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 250.19 118.11 0)
+			(at 228.6 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10138,7 +10158,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 118.11 0)
+			(at 228.6 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10149,7 +10169,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 250.19 118.11 0)
+			(at 228.6 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13910,8 +13930,7 @@
 	)
 	(symbol
 		(lib_id "2026-06-10_00-17-41:BC9VPC")
-		(at 22.86 49.53 270)
-		(mirror x)
+		(at 22.86 38.1 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13921,7 +13940,7 @@
 		(dnp no)
 		(uuid "c84e2791-4a04-4e1f-a606-e1b5c2eec0ff")
 		(property "Reference" "B2"
-			(at 26.67 44.45 90)
+			(at 26.67 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13931,7 +13950,7 @@
 			)
 		)
 		(property "Value" "BC9VPC"
-			(at 26.67 44.45 0)
+			(at 26.67 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13942,7 +13961,7 @@
 			)
 		)
 		(property "Footprint" "Battery Holder BC9VPC:BC9VPC_MPD"
-			(at 22.86 49.53 0)
+			(at 22.86 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13954,7 +13973,7 @@
 			)
 		)
 		(property "Datasheet" "BC9VPC"
-			(at 22.86 49.53 0)
+			(at 22.86 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13966,7 +13985,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 22.86 49.53 0)
+			(at 22.86 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13977,7 +13996,7 @@
 			)
 		)
 		(property "LCSC Part #" ""
-			(at 22.86 49.53 90)
+			(at 22.86 38.1 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15794,8 +15813,7 @@
 	)
 	(symbol
 		(lib_id "2026-06-10_00-17-41:BC9VPC")
-		(at 22.86 31.75 270)
-		(mirror x)
+		(at 22.86 22.86 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15805,7 +15823,7 @@
 		(dnp no)
 		(uuid "e9e5a802-211b-42a3-8b40-e2718b3b4abc")
 		(property "Reference" "B1"
-			(at 26.67 26.67 90)
+			(at 26.67 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15815,7 +15833,7 @@
 			)
 		)
 		(property "Value" "BC9VPC"
-			(at 26.67 26.67 0)
+			(at 26.67 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15826,7 +15844,7 @@
 			)
 		)
 		(property "Footprint" "Battery Holder BC9VPC:BC9VPC_MPD"
-			(at 22.86 31.75 0)
+			(at 22.86 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15838,7 +15856,7 @@
 			)
 		)
 		(property "Datasheet" "BC9VPC"
-			(at 22.86 31.75 0)
+			(at 22.86 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15850,7 +15868,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 22.86 31.75 0)
+			(at 22.86 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15861,7 +15879,7 @@
 			)
 		)
 		(property "LCSC Part #" ""
-			(at 22.86 31.75 90)
+			(at 22.86 22.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16185,7 +16203,7 @@
 	)
 	(symbol
 		(lib_id "power:-9V")
-		(at 228.6 133.35 180)
+		(at 250.19 133.35 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16196,7 +16214,7 @@
 		(fields_autoplaced yes)
 		(uuid "f4a83813-508b-49d8-ad5d-9d1e6f3f92f2")
 		(property "Reference" "#PWR044"
-			(at 228.6 129.54 0)
+			(at 250.19 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16207,7 +16225,7 @@
 			)
 		)
 		(property "Value" "-9V"
-			(at 228.6 138.43 0)
+			(at 250.19 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16217,7 +16235,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 228.6 133.35 0)
+			(at 250.19 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16228,7 +16246,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228.6 133.35 0)
+			(at 250.19 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16239,7 +16257,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-9V\""
-			(at 228.6 133.35 0)
+			(at 250.19 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
