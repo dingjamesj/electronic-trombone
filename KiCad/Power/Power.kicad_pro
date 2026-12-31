@@ -178,6 +178,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -189,6 +190,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -200,6 +202,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -546,10 +549,10 @@
     "page_layout_descr_file": ""
   },
   "schematic": {
-    "annotate_start_num": 26,
+    "annotate_start_num": 0,
     "annotation": {
       "method": 0,
-      "sort_order": 1
+      "sort_order": 0
     },
     "bom_export_filename": "/home/baibai/Documents/Projects/Electronic Trombone/Build/Aug 20 2026/Power.csv",
     "bom_fmt_presets": [],
@@ -719,7 +722,7 @@
         "uuid": "81f5f068-5e1a-45ef-aea1-95bb29db9f23"
       }
     ],
-    "used_designators": "#PWR1-64,B1-2,C1-4,C25-34,D1-4,D24-27,H17-20,J1-4,J9-16,R1-10,R43-51,RV1-9,RV25-33,SW1,TP1-18,TP25-29,U1-4",
+    "used_designators": "#PWR1-87,B1-2,B27-28,C1-8,C25-34,D1-4,D24-30,H1-4,H17-20,H27-30,J1-16,J27-34,R1-10,R27-36,R43-51,RV1-9,RV25-35,SW1,SW27,TP1-18,TP25-31,U1-4,U27-30",
     "variants": []
   },
   "sheets": [
